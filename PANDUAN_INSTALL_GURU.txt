@@ -1,0 +1,29 @@
+PANDUAN MENJALANKAN SISTEM INFORMASI SIPANDA
+(Untuk Guru / Dosen Penilai)
+===========================================================
+
+Persyaratan Sistem:
+1. Membutuhkan Web Server Lokal seperti XAMPP atau Laragon.
+2. Membutuhkan MySQL / MariaDB.
+3. Membutuhkan PHP versi 7.4 ke atas.
+
+Langkah-langkah Instalasi:
+1. Pindahkan (Copy) folder "SIPANDA" ini ke dalam folder document root server lokal Anda:
+   - Jika menggunakan XAMPP, letakkan di: C:\xampp\htdocs\SIPANDA
+   - Jika menggunakan Laragon, letakkan di: C:\laragon\www\SIPANDA
+
+2. Pembuatan Database:
+   - Buka aplikasi phpMyAdmin (atau aplikasi database manager lainnya seperti HeidiSQL).
+   - Buat sebuah database baru dengan nama: db_sipanda_paud
+   - Lakukan "Import" pada file database yang telah dilampirkan bersama folder ini (misalnya database_baru.sql).
+
+3. Konfigurasi Koneksi (PENTING):
+   - Jika password root MySQL Anda bukan kosong (""), silakan buka file koneksi.php.
+   - Ubah password-nya menjadi password milik Anda.
+   - Default sistem ini menggunakan username "root" dan password "" (kosong).
+
+4. Menjalankan Aplikasi:
+   - Jika Anda menggunakan XAMPP, buka browser dan akses: http://localhost/SIPANDA/
+   - Jika menggunakan Laragon, buka browser dan akses: http://SIPANDA.test/ (atau http://localhost/SIPANDA/)
+
+Selamat mencoba Sistem SIPANDA Terpadu Restu 2!
